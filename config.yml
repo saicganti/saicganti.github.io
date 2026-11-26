@@ -1,0 +1,10 @@
+title: Saicharan Gantimahapatruni | CS ePortfolio
+description: Computer Science Capstone ePortfolio - Backend & Full-Stack Software Engineering
+theme: minima  # Clean, minimalist, recruiter-friendly built-in Jekyll theme
+
+header_pages:
+  - index.md
+  - code-review.md
+  - artifacts/software-design.md
+  - artifacts/algorithms.md
+  - artifacts/databases.md
