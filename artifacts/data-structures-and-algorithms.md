@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Artifact 1 - Software Design & Engineering
+title: Artifact 2 - Data Structures and Algorithms
 ---
 
 # Pirate Intelligent Agent
