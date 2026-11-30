@@ -22,3 +22,13 @@ For the purposes of demonstrating my skills and journey in this technology field
 
 
 All three of these artifacts were already prepared previously, but needed enhancements. For example, I rewrote the SubTrack subscription tracker app from .NET to Java (Spring Boot) using PostgreSQL. For the category of data structures and algorithms (pirate intelligent agent), which involved creating a bot to play a treasure hunt game, I chose to use a few techniques to improve the efficiency and speed of the program. I used similar techniques with additional ones for database security for the third category of databases, which involved a travel booking app. Enhancing a program requires understanding the details of the original program, what to change, how to change it without breaking other parts of the program, etc. Thus, successfully making a program better is an indication of great skill and dedication to the craft.
+
+## Links
+
+[Code Review](code-review.md)
+
+[Software Design Artifact](artifacts/software-design.md)
+
+[Data Structures and Algorithms Artifact](artifacts/algorithms.md)
+
+[Databases Artifact](artifacts/databases.md)
