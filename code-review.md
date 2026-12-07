@@ -2,7 +2,6 @@
 layout: page
 title: Code Review
 ---
-
 # Informal Code Review
 
 [Video 1](https://www.youtube.com/watch?v=y50qMkmMpUE) 
